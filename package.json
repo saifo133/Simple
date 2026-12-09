@@ -1,0 +1,31 @@
+{
+  "name": "simple",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/alexandria": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/el-messiri": "^5.3.1",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/jost": "^5.3.1",
+    "@fontsource/tajawal": "^5.3.0",
+    "lucide-react": "^1.88.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1"
+  },
+  "type": "module",
+  "private": true
+}
